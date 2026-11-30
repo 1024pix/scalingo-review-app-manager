@@ -1,3 +1,9 @@
+## [2.2.12](https://github.com/1024pix/scalingo-review-app-manager/compare/v2.2.11...v2.2.12) (2026-11-30)
+
+### :arrow_up: Montée de version
+
+- [#135](https://github.com/1024pix/scalingo-review-app-manager/pull/135) Update dependency cron to v4.4.2 (root)
+
 ## [2.2.11](https://github.com/1024pix/scalingo-review-app-manager/compare/v2.2.10...v2.2.11) (2026-11-24)
 
 ### :arrow_up: Montée de version
