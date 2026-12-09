@@ -1,3 +1,9 @@
+## [2.2.13](https://github.com/1024pix/scalingo-review-app-manager/compare/v2.2.12...v2.2.13) (2026-12-09)
+
+### :arrow_up: Montée de version
+
+- [#136](https://github.com/1024pix/scalingo-review-app-manager/pull/136) Update dependency nock to v15.0.7 (root)
+
 ## [2.2.12](https://github.com/1024pix/scalingo-review-app-manager/compare/v2.2.11...v2.2.12) (2026-11-30)
 
 ### :arrow_up: Montée de version
