@@ -1,3 +1,9 @@
+## [2.2.14](https://github.com/1024pix/scalingo-review-app-manager/compare/v2.2.13...v2.2.14) (2026-12-10)
+
+### :arrow_up: Montée de version
+
+- [#138](https://github.com/1024pix/scalingo-review-app-manager/pull/138) Update Node.js to v26.14.0 (root)
+
 ## [2.2.13](https://github.com/1024pix/scalingo-review-app-manager/compare/v2.2.12...v2.2.13) (2026-12-09)
 
 ### :arrow_up: Montée de version
