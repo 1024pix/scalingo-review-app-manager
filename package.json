@@ -22,7 +22,7 @@
   ],
   "dependencies": {
     "cron": "4.4.2",
-    "scalingo": "0.24.2"
+    "scalingo": "0.24.6"
   },
   "devDependencies": {
     "chai": "6.3.0",
