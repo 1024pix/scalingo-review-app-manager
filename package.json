@@ -21,7 +21,7 @@
     "greenit"
   ],
   "dependencies": {
-    "cron": "4.4.2",
+    "cron": "5.0.0",
     "scalingo": "0.24.2"
   },
   "devDependencies": {
